@@ -8,7 +8,7 @@ Tugas mata kuliah Kewirausahaan. Kalkulator peluang SNBP dan SNBT untuk 17 PTN d
 
 [Coba demo](https://ekslimau.github.io/Lolosptn-AI/) · [Lihat kode](https://github.com/ekslimau/Lolosptn-AI), fork dari [Fuxuaugh/Lolosptn-AI](https://github.com/Fuxuaugh/Lolosptn-AI)
 
-<a href="https://ekslimau.github.io/Lolosptn-AI/"><img src="img/lolosptn.jpg" width="300" height="608" alt="Beranda demo LolosPTN.AI di layar HP: skor UTBK 618 dan peluang Informatika UPN Veteran 64,51%"></a>
+<a href="https://ekslimau.github.io/Lolosptn-AI/"><img src="img/lolosptn.jpg" width="240" height="486" alt="Beranda demo LolosPTN.AI di layar HP: skor UTBK 618 dan peluang Informatika UPN Veteran 64,51%"></a>
 
 ## Kebun Tugas
 
