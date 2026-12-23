@@ -1,51 +1,27 @@
-# ekslimau
+<h1><img src="img/nama.svg" width="1000" height="320" alt="ekslimau"></h1>
 
-Proyek kuliah dan kompetisi, ditulis dengan TypeScript dan C.
+<h2 align="center">Kalahkan bot limau</h2>
 
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="36" height="36" alt="React dan React Native" title="React dan React Native">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/ffffff">
-  <img src="https://cdn.simpleicons.org/nextdotjs/000000" width="36" height="36" alt="Next.js" title="Next.js">
-</picture>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/c/c-original.svg" width="36" height="36" alt="C" title="C">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="36" height="36" alt="Git" title="Git">
+<p align="center">Kamu limau dan jalan duluan. Klik satu kotak.<br>Bot ini hampir selalu benar, tapi punya <b>satu kelemahan</b>.</p>
+
+<p align="center">
+<a href="main/l___x____.md"><img src="img/kosong.svg" width="76" height="76" alt="Taruh limau di kiri atas"></a><a href="main/_l__x____.md"><img src="img/kosong.svg" width="76" height="76" alt="Taruh limau di tengah atas"></a><a href="main/__l_x____.md"><img src="img/kosong.svg" width="76" height="76" alt="Taruh limau di kanan atas"></a><br>
+<a href="main/___lx____.md"><img src="img/kosong.svg" width="76" height="76" alt="Taruh limau di kiri tengah"></a><a href="main/x___l____.md"><img src="img/kosong.svg" width="76" height="76" alt="Taruh limau di tengah"></a><a href="main/x____l___.md"><img src="img/kosong.svg" width="76" height="76" alt="Taruh limau di kanan tengah"></a><br>
+<a href="main/____x_l__.md"><img src="img/kosong.svg" width="76" height="76" alt="Taruh limau di kiri bawah"></a><a href="main/____x__l_.md"><img src="img/kosong.svg" width="76" height="76" alt="Taruh limau di tengah bawah"></a><a href="main/____x___l.md"><img src="img/kosong.svg" width="76" height="76" alt="Taruh limau di kanan bawah"></a>
 </p>
-
-## LolosPTN.AI
-
-Tugas mata kuliah Kewirausahaan. Kalkulator peluang SNBP dan SNBT untuk 17 PTN dan 740 prodi di Jawa Timur, dibuat dengan Next.js dan TypeScript.
-
-[Coba demo](https://ekslimau.github.io/Lolosptn-AI/) · [Lihat kode](https://github.com/ekslimau/Lolosptn-AI), fork dari [Fuxuaugh/Lolosptn-AI](https://github.com/Fuxuaugh/Lolosptn-AI)
-
-<a href="https://ekslimau.github.io/Lolosptn-AI/"><img src="img/lolosptn-beranda.jpg" width="240" height="486" alt="Beranda demo LolosPTN.AI di layar HP: tulisan Cukup tinggi, skor contoh 618, dan peluang Informatika UPN Veteran 64,51%"></a>
 
 <details>
-<summary>Layar hasil</summary>
+<summary><b>Kasih petunjuk</b></summary>
 <br>
-<img src="img/lolosptn-hasil.jpg" width="240" height="486" alt="Halaman hasil: menara peluang 64,51% untuk Informatika UPN Veteran dengan skor 618">
+
+Pembuka di tengah dan di sudut dijawab bot dengan benar. Cari di tempat lain.
+
 </details>
 
-## Kebun Tugas
+<details>
+<summary><b>Belah limaunya</b></summary>
+<br>
 
-Proyek untuk kompetisi, tidak terpilih. Manajer tugas dan jadwal kuliah yang jalan offline tanpa akun, dibuat dengan Expo, React Native, dan TypeScript.
+<p align="center"><picture><img src="img/isi.svg" width="440" height="440" alt="Irisan limau berisi yang kupakai: TypeScript, Rust, C, Python, React, dan Next.js"></picture></p>
 
-Setiap tugas menjadi tanaman. Ia bertunas saat deadline tinggal 3 hari atau kurang dan tumbuh saat deadline masih jauh. Tugas yang selesai tepat waktu mekar, yang terlambat layu.
-
-<p>
-<img src="img/tunas.svg" width="96" height="96" alt="Tanaman tahap tunas">
-<img src="img/tumbuh.svg" width="96" height="96" alt="Tanaman tahap tumbuh">
-<img src="img/mekar.svg" width="96" height="96" alt="Tanaman tahap mekar">
-<img src="img/layu.svg" width="96" height="96" alt="Tanaman tahap layu">
-</p>
-
-[Lihat kode](https://github.com/ekslimau/kebun_tugas)
-
-## 7-SEG Calculator
-
-Tugas kuliah. Program C untuk operasi tambah, kurang, kali, dan bagi, konversi desimal ke biner dan heksadesimal, serta simulasi seven segment display dengan truth table.
-
-[Lihat kode](https://github.com/ekslimau/7segmentcalc)
+</details>
